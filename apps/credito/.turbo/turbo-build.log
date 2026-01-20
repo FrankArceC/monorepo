@@ -1,0 +1,55 @@
+[?9001h[?1004h[?25l[2J[m[H]0;npm[?25h]0;npm run build[?25l
+> credito@0.1.0 build
+> next build[6;1H[?25h[K]0;C:\WINDOWS\system32\cmd.exe [35m[1mAttention[m: Next.js now collects completely anonymous t
+[7;18Htelemetry regarding
+[7;18Hg usage.
+This information i
+[7;18His used to shape Ne
+[7;18Hext.js' roadmap and
+[7;18Hd prioritize featur
+[7;18Hres.
+You can learn more
+[7;18He, including how to
+[7;18Ho opt-out if you'd 
+[7;18H not like to partic
+[7;18Hcipate in this anon
+[7;18Hnymous program, by 
+[7;18H visiting the follo
+[7;18Howing URL:
+[36mhttps://nextjs.org[m
+[36m[7;18Hg/telemetry        [m
+
+[38;2;173;127;168m[1m▲ Next.js 16.1.4[m (
+[7;18H(Turbopack)        
+
+[37m[1m [m Creating an opti
+[7;18Himized production b
+[7;18Hbuild ...
+[32m[1m✓[m Compiled success
+[7;18Hsfully in 13.2s    
+[?25l[37m[1m [m Running TypeScri
+[7;18Hipt  [36m.[K[13C[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[?25h[?25l[37m[1m [m Finished TypeScript in 10.9s  [36m.[m[K[18C[7;1H                  [7;37H[6;1H[K[18C[?25h[37m[1m [m Finished TypeScr[32m[1m✓[m Finished TypeScript in 10.9s 
+[?25l[37m[1m [m Collecting page 
+[7;18H data using 7 worke
+[7;18Hers  [36m.[K[13C[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[37m[1m[6;1H [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[?25h[37m[1m [m Collecting page data using 7 worke[32m[1m✓[m Collecting page 
+[7;18H data using 7 worke
+[7;18Hers in 2.8s        
+[?25l[37m[1m [m Generating stati
+[7;18Hic pages using 7 wo
+[7;18Horkers (0/4)  [36m[    [m
+[36m[7;18H ][17C[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[=   ][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[==  ][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[=== ][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[ ===][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[  ==][m[K[18C[7;1H                  [7;37H[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[   =][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[    ][m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[   =][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (1/4)  [36m[  ==][m[K[18C[6;1H                                    [7;37H[32m[1m[5;1H✓[m Generating static pages using 7 workers (4/4) in 2.1s[?25h
+[?25l[37m[1m [m Finalizing page 
+[7;18H optimization  [36m.   [m[8;1H[K[18C[37m[1m[6;1H [m Finalizing page optimization in 18[32m[1m✓[m Finalizing page [?25h
+[7;18H optimization in 18
+[7;18H8.9ms
+
+[4mRoute (app)[24m       [8;1H
+┌ ○ /
+└ ○ /_not-found   
+
+
+○  (Static)  prere
+[7;18Hendered as static c
+[7;18Hcontent
+
+[K[?9001l[?1004l

@@ -1,0 +1,50 @@
+[?9001h[?1004h[?25l[2J[m[H]0;npm[?25h]0;npm run build⠙[K[?25l[H[?25h[?25l[K
+> inventario@0.1.0 build
+> next build[6;1H[?25h[K⠹[K]0;C:\WINDOWS\system32\cmd.exe [38;2;173;127;168m[1m▲ Next.js 16.1.4[m (Turbopack)
+
+[37m[1m [m Creating an opti
+[7;18Himized production b
+[7;18Hbuild ...
+[32m[1m✓[m Compiled success
+[7;18Hsfully in 11.9s    
+[?25l[37m[1m [m Running TypeScri
+[7;18Hipt  [36m.[K[13C[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScri
+[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[37m[1m[7;1H [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m.[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m [m Running TypeScript  [36m...[m[K[18C[7;1H                  [7;37H[?25h[?25l[37m[1m [m Finished TypeScript in 10.3s  [36m.[m[K[18C[7;1H                  [7;37H[6;1H[K[18C[?25h[37m[1m [m Finished TypeScr[32m[1m✓[m Finished TypeScript in 10.3s 
+[?25l[37m[1m [m Collecting page 
+[7;18H data using 7 worke
+[7;18Hers  [36m.[K[13C[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 worke
+[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m[6;1H [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m...[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m.[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[37m[1m [m Collecting page data using 7 workers  [36m..[m[K[18C[37m[1m[6;1H [m Collecting page data using 7 workers  [36m...[m[K[18C[37m[1m[6;1H [m Collecting page data using 7 workers  [36m.[m[K[18C[37m[1m[6;1H [m Collecting page data using 7 workers  [36m..[m[K[18C[7;1H                  [7;37H[37m[1m[6;1H [m Collecting page data using 7 worke[32m[1m✓[m Collecting page [?25h
+[7;18H data using 7 worke
+[7;18Hers in 4.9s        
+[?25l[37m[1m [m Generating stati
+[7;18Hic pages using 7 wo
+[7;18Horkers (0/4)  [36m[    [m
+[36m[7;18H ][17C[m[K[18C[7;1H                  [7;37H[6;1H                  [6;37H[5;1H                  [5;37H[37m[1m [m Generating static pages using 7 workers (0/4)  [36m[=   ][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[==  ][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[=== ][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[ ===][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[  ==][m[K[18C[6;1H                                    [7;37H[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[   =][m[K[18C[37m[1m[5;1H [m Generating static pages using 7 workers (0/4)  [36m[    ][m[K[18C[32m[1m[5;1H✓[m Generating static pages using 7 workers (4/4) in 1571.0ms[?25h
+[?25l[37m[1m [m Finalizing page 
+[7;18H optimization  [36m.   [m[8;1H[K[18C[7;1H                  [7;37H[37m[1m[6;1H [m Finalizing page optimization in 19[32m[1m✓[m Finalizing page [?25h
+[7;18H optimization in 19
+[7;18H9.0ms
+
+[4mRoute (app)[24m       [8;1H
+┌ ○ /
+└ ○ /_not-found   
+
+
+○  (Static)  prere
+[7;18Hendered as static c
+[7;18Hcontent
+
+[1mnpm[22m [96mnotice        [8;1H[m
+[1mnpm[22m [96mnotice [mNew [31mmaj[m
+[31m[7;18Hjor [mversion of npm 
+[7;18H available! [31m10.9.3 [m
+[7;18H -> [34m11.7.0[K[m
+[1mnpm[22m [96mnotice [mChangel
+[7;18Hlog: [34mhttps://github[m
+[34m[7;18Hb.com/npm/cli/relea[m
+[34m[7;18Hases/tag/v11.7.0   [m
+[1mnpm[22m [96mnotice [mTo upda
+[7;18Hate run: [4mnpm instal[24m
+[4m[7;18Hll -g npm@11.7.0[24m   [8;1H
+[1mnpm[22m [96mnotice        [8;1H[m
+[?9001l[?1004l
